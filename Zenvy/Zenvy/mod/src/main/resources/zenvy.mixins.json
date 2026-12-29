@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.zenvy.mixin","compatibilityLevel":"JAVA_21","client":["ZoomMixin"],"injectors":{"defaultRequire":1}}
